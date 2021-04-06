@@ -8,7 +8,7 @@ The app can do the following:
 * View expenses in a Pie chart, Bar chart and in list form
 
 # Video Demo
-<iframe width="560" height="315" src="https://www.youtube.com/embed/DQAZr-1yLKM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+ [video](<iframe width="560" height="315" src="https://www.youtube.com/embed/DQAZr-1yLKM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>)
 
 # Screen shots
 ![](https://res.cloudinary.com/du0idiszw/image/upload/c_scale,w_360/v1617556776/Screenshot_20210404-180908_tez3li.png)
